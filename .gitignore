@@ -1,0 +1,15 @@
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Real secrets (NEVER push to GitHub)
+.env
+
+# Local raw data files & OS junk
+data/
+*.csv
+*.json
+!tests/*.json
+.DS_Store
