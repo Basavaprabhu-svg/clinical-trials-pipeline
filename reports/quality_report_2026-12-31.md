@@ -1,7 +1,7 @@
 # Data Quality Summary Report — 2026-12-31
 
 **Overall Status:** `PASS`  
-**Checked At (UTC):** 2026-12-31T15:16:25.568270+00:00
+**Checked At (UTC):** 2026-12-31T15:58:19.306870+00:00
 
 ## Row Counts
 | Table | Row Count |
